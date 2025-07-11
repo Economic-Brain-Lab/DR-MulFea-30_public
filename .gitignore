@@ -1,0 +1,17 @@
+# ignore everything
+*
+
+# exceptions
+!.gitignore
+!/*.txt
+!/00_Scripts
+!/00_Scripts/*
+# !/01_Sourcedata
+# !/01_Sourcedata/RUN
+# !/01_Sourcedata/RUN/*
+
+# remove file types
+*.dll
+*.h
+*.docx
+*.log
