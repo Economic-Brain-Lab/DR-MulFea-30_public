@@ -1,0 +1,17 @@
+# add all
+!*
+# add files and folders
+BHV/*
+EEG/*
+EYE/*
+LOG/*
+# remove hidden files
+_*
+.*
+# exceptions
+!.gitignore
+!.gitkeep
+!*.md
+!*.pdf
+!*.txt
+!*.yml

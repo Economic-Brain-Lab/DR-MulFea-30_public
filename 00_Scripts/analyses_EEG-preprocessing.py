@@ -1,12 +1,12 @@
 '''
-Author: Dragan Rangelov (d.rangelov@uq.edu.au)
-File Created: 2021-05-21
+Author: Dragan Rangelov (drangelov@swin.edu.au)
+File Created: 2025-07-08
 -----
-Last Modified: 2021-05-21
-Modified By: Dragan Rangelov (d.rangelov@uq.edu.au)
+Last Modified: 2025-07-22
+Modified By: Dragan Rangelov (drangelov@swin.edu.au)
 -----
-Licence: Creative Commons Attribution 4.0
-Copyright 2019-2021 Dragan Rangelov, The University of Queensland
+Licence: Creative Commons Attribution 4.0 International
+Copyright 2025-2025 Dragan Rangelov, Swinburne University of Technology
 '''
 #===============================================================================
 # issue tracker

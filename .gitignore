@@ -2,16 +2,23 @@
 *
 
 # exceptions
-!.gitignore
-!/*.txt
 !/00_Scripts
-!/00_Scripts/*
-# !/01_Sourcedata
-# !/01_Sourcedata/RUN
-# !/01_Sourcedata/RUN/*
+!/01_Sourcedata
+!.gitignore
+!.gitkeep
+# !/*.txt
+# !/00_Scripts
+# !/00_Scripts/**
+# # !/01_Sourcedata
+# # !/01_Sourcedata/RUN
+# # !/01_Sourcedata/RUN/*
 
-# remove file types
-*.dll
-*.h
-*.docx
-*.log
+# # remove file types
+# *.dll
+# *.h
+# *.docx
+# *.log
+
+# # remove hidden folders
+# _*
+# core*

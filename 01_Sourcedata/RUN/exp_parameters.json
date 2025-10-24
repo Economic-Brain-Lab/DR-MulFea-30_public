@@ -1,0 +1,154 @@
+{
+  "demo":
+  {
+    "nTrialsPerBlock":
+    {
+      "value": 24,
+      "description": "How many trials should be run per block."
+    }
+  },
+  "main":
+  {
+    "nTrialsPerBlock":
+    {
+      "value": 60,
+      "description": "How many trials should be run per block."
+    },
+    "nBlocks":
+    {
+      "value": 12,
+      "description": "The maximal number of blocks to be run."
+    }
+  },
+  "stim":
+  {
+    "cueWidth":
+    {
+      "value": 1.5,
+      "description": "The width of the cue stimulus, in degrees of visual angle."
+    },
+    "cueColor":
+    {
+      "value": [1,1,1],
+      "description": "The RGB color of the cue stimulus, in 0-1 range."
+    },
+    "circleRadius":
+    {
+      "value": 4,
+      "description": "The radius of the central dot patch, in degrees of visual angle."
+    },
+    "circleNDots":
+    {
+      "value": 160,
+      "description": "The number of dots presented in the circle"
+    },
+    "circleOffset":
+    {
+      "value": 8,
+      "description": "The offset of individual patches from the centre, in degrees of visual angle."
+    },
+    "colorWheelSV":
+    {
+      "value":[1,0.5],
+      "description": "Saturation and Value of colours in the color wheel, in HSV coordinates."
+    },
+    "dotSize":
+    {
+      "value": 0.1,
+      "description": "The diameter of individual dots, in degrees of visual angle."
+    },
+    "dotSpeed":
+    {
+      "value": 3,
+      "description": "Dot speed in degrees of visual angle per second"
+    },
+    "dotLife":
+    {
+      "value": 0.200,
+      "description": "Dot life in seconds"
+    },
+    "dotCoherence":
+    {
+      "value": 1, 
+      "description": "The coherence of dot motion, expressed as kappa parameter of the von Mises distribution."
+    },    
+    "fixationRadius":
+    {
+      "value": 3,
+      "description": "The radius of fixation area."
+    },
+    "ITI":
+    {
+      "value": 1,
+      "description": "Time period between trials in seconds"
+    },
+    "nMotionDirs":
+    {
+      "value": 360,
+      "description": "The number of possible motion directions."
+    },
+    "motionDiffs":
+    {
+      "value": [45, 135],
+      "description": "The range of possible differences between component motions in degrees"
+    },
+    "dialRadius":
+    {
+      "value": [1,8],
+      "description": "The minimum and maxium radius of the response dial, in degrees of visual angle."
+    },
+    "textHeight":
+    {
+      "value": 0.75,
+      "description": "The height of letters, in degrees of visual angle."
+    },
+    "textWidth":
+    {
+      "value": 30,
+      "description": "The width of one line of text, after which the new line starts."
+    },
+    "textPosition":
+    {
+      "value": [-15, 0],
+      "description": "The x and y coordinates where the text should be presented, in degrees of visual angle."
+    },
+    "fixationDuration":
+    {
+      "value": 1,
+      "description": "The period during which cue is presented, in seconds"
+    },
+    "bufferDuration":
+    {
+      "value": [0.5,1.0],
+      "description": "The period during which random motion is presented, in seconds"
+    },
+    "signalDuration":
+    {
+      "value": 0.8,
+      "description": "The period during which coherent motion is presented in both patches, in seconds"
+    },
+    "responseDeadline":
+    {
+      "value": 6,
+      "description": "The period during which participants can respond, in seconds"
+    },
+    "feedbackDuration":
+    {
+      "value": 0.5,
+      "description": "The period during which response feedback is presented, in seconds."
+    },
+    "warningDuration":
+    {
+      "value": 0.5,
+      "description": "The period during which warning is presented, in seconds."
+    }
+  },
+  "hardware":
+  {
+    "padHeight":
+    {
+      "value": 8,
+      "description": "The height (y-axis) of the response pad, in cm "
+    }
+  }
+}

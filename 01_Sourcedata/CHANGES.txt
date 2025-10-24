@@ -1,0 +1,23 @@
+@Author: Dragan Rangelov <uqdrange>
+@Date:   07-3-2019
+@Email:  d.rangelov@uq.edu.au
+@Last modified by:   uqdrange
+@Last modified time: 22-10-2019
+@License: CC-BY-4.0
+
+# This file documents changes that are added __after__ the version 1.0
+16/10/19 v1.1 added support for usb2lpt adapted
+17/10/19 v1.2 added extra data columns in tsv.gz files
+18/10/19 v1.2 added PIXEL_SIZE info to edf files
+18/10/19 v1.2 added edf2asc_linux file to RUN - this converts edf files in linux
+21/10/19 v1.2 added timestamps to edf file names
+22/10/19 v1.2 added date to edf timestamps
+22/10/19 v1.2 added checking if the staircase has finished in the run_MAIN.py
+              if not, then the default coherence value is used
+15/04/21 v2.0 added trialTypes structure to control how informative peripheral
+              stimuli are
+22/04/21 v2.0 pseudo-random mixing of experimental conditions per block. 
+	          12 blocks / 48 trials per block
+23/04/21 v2.0 flattened trialType structure (len = nBlocks x nTrialsPerBlock)
+23/04/21 v2.0 changed trigger messages to use 2 bytes encoding, 
+              which means two triggers are sent for each event  

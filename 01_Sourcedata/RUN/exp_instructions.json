@@ -1,0 +1,111 @@
+{
+  "MAIN":
+  [
+    "This is the main part of this experiment",
+    "",
+    "The task will be the same as in the last block of practice.",
+    "",
+    "Please let the researcher know that you are ready to go and wait for further instructions."
+  ],
+  "DEMO":
+  {
+    "trainLeft":
+    [
+      "Welcome to our experiment!",
+      "",
+      "This is the practice part, where you will learn how to respond in our task.",
+      "",
+      "Every trial will start with a task cue shown in the centre of the screen.", 
+      "In this block, the cue will be an arrowhead pointing LEFT.",
+      "",
+      "Please fixate the cue with your eyes as best you can. After a while the cue will disapper.",
+      "",
+      "Next, a coloured fixation circle will appear in the centre of the screen. Please keep your gaze on the fixation circle.",
+      "Together with the fixation, two circular patches of randomly moving dots will appear to the left and right from the fixation.",
+      "At some point, dots will start moving coherently in both patches for a brief time period.",
+      "As directed by the LEFT-pointing cue, please try to discern the motion direction shown in the LEFT patch.",
+      "",
+      "After a little while, the response display will replace the motion patches.",
+      "The display will comprise two concentric yellow rings, together with a white ring with a small white circle.",
+      "The white ring will serve as response dial. Using the computer mouse, you can vary the orientation and the size of the dial.",
+      "",
+      "Please adjust the orientation of the dial, such that the small white circle points in the direction of the motion which was shown in the LEFT patch.",
+      "In addition, please adjust to size of the dial, such that it reflects your confidence about the reported motion direction.",
+      "Smaller circle indicates lower confidence, and larger circle indicates higher confidence.",
+      "",
+      "When you are happy with your response, please press the left mouse button to continue.",
+      "After your response, the correct answer will be briefly shown in the form of a green circle.", 
+      "",
+      "When you are ready, press SPACE key to start."
+    ],
+    "trainRight":
+    [
+      "In this part, everything will be the same as previously.",
+      "",
+      "The only difference is that the cue will be a RIGHT-pointing arrowhead.",
+      "Your task will be report the motion direction shown in the RIGHT patch, as well as your confidence about your response.",
+      "",
+      "When you are ready, press SPACE key to start."
+    ],
+    "trainCentre":    
+    [
+      "In this part, everything will be the same as previously.",
+      "",
+      "The only difference is that the cue will be a DIAMOND.",
+      "Your task will be report the AVERAGE of motion directions shown in the left and the right patch, as well as your confidence about your response.",
+      "",
+      "For example, if the motion on the right goes to 11 o'clock and the motion on the left to 1 o'clock, the correct answer would be 12 o'clock.",
+      "",
+      "When you are ready, press SPACE key to start."
+    ],
+    "trainColour":
+    [
+      "In this part, everything will be the same as previously.",
+      "",
+      "The only difference is that the cue will be a CIRCLE.",
+      "Your task will be report the COLOUR of the fixation circle, as well as your confidence about your response.",
+      "",
+      "To assist you with the task, the response display will show a colour wheel together with the response dial.",
+      "Using the dial, you simply need to indicate the colour on the wheel that matches the colour of fixation circle.",
+      "",
+      "When you are ready, press SPACE key to start."
+    ],
+    "trainAll":
+    [
+      "In this part, everything will be the same as previously.",
+      "",
+      "The only difference is that the cue will change randomly across trials.",
+      "",
+      "Your task will be report the attributes indicated by the cue:",
+      "   LEFT arrowhead: report the motion in the LEFT patch,",
+      "   RIGHT arrowhead: report the motion in the RIGHT pathch,",
+      "   DIAMOND: report the AVERAGE of the left and the right motions,",
+      "   CIRCLE: reporthe the COLOUR of the fixation circle.",
+      "",
+      "When you are ready, press SPACE key to start."
+    ],
+    "trainSpeed":
+    [
+      "In this part, everything will be the same as previously.",
+      "",
+      "The only difference is that now you will have to respond within a certain deadline.",
+      "",
+      "There is no need to rush, the deadline should provide you with plenty of time.",
+      "In case you do not meet the deadline, an exlamation mark will be shown.",
+      "For every trial you miss, you will have to complete an additional trial prior to completing the block.",
+      "",
+      "When you are ready, press SPACE key to start."
+    ],
+    "trainGaze":
+    [
+      "In this part, everything will be the same as previously.",
+      "",
+      "The only difference is that now you will have to keep looking at the fixation circle as long as it is shown on the screen.",
+      "",
+      "In case you break the fixation, an exlamation mark will be shown.",
+      "For every trial you miss, you will have to complete an additional trial prior to completing the block.",
+      "",
+      "When you are ready, press SPACE key to start."
+    ]
+  }
+}
